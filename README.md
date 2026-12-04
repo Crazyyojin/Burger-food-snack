@@ -19,10 +19,10 @@ Check your past orders anytime from the main menu
 
 Files
 
-main.c - the main program and the menu
-order.h - the menu, taking orders, and the input helpers
-payment.h - everything about payment and the OTP
-receipt.h - printing the receipt, saving it, and viewing order history
+'main.c' - the main program and the menu
+'order.h' - the menu, taking orders, and the input helpers
+'payment.h' - everything about payment and the OTP
+'receipt.h' - printing the receipt, saving it, and viewing order history
 
 How to run it
 
@@ -49,5 +49,4 @@ Good to know
 The GCash and PayMaya payments are only a simulation, so no real money is used. The OTP is shown on the screen instead of being sent to a phone.
 I used emojis for the design, so the terminal needs to support UTF-8 to show them properly.
 
-Made by Eugene P. Clarito, BSIT-1A
 
